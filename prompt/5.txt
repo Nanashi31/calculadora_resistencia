@@ -1,0 +1,15 @@
+Necesito la creación de una solución de gestión de estado para una aplicación móvil utilizando Dart 3.9+ y Flutter 3.35+, siguiendo un enfoque de Arquitectura Limpia (Clean Architecture).
+ 
+La solución debe incluir los siguientes componentes:
+ 
+1. Estado inicial del calculador (debe inicializar variables para Band1, Band2, Multiplicador y Tolerancia con valores por defecto, y una variable String para el resultado calculado).
+2. Métodos para actualizar cada componente de la resistencia por separado (por ejemplo, setBand1(String color), setMultiplier(String color)).
+3. Un método para calcular el valor de la resistencia y la tolerancia en ohmios (Ω) a partir de los valores de las bandas (debe actualizar la variable de resultado).
+ 
+Por favor, incluye los siguientes detalles en tu respuesta:
+ 
+1. La ruta del archivo donde deben crearse los archivos de gestión de estado (por ejemplo: lib/features/resistencia/presentation/cubit/).
+2. Una breve explicación de la función de cada componente.
+3. Fragmentos de código que muestren la declaración del gestor de estado y cómo actualizar su estado.
+ 
+Asegúrate de que la implementación siga los principios SOLID y utilice el paquete flutter_bloc para la gestión de estado (Cubit). Evita complejidades innecesarias en el código y prioriza la claridad y la eficiencia. La respuesta debe mantener un tono profesional, adecuado para una audiencia de desarrolladores.

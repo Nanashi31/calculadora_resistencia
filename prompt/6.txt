@@ -1,0 +1,12 @@
+Necesito la implementación de una pantalla de aplicación Flutter para la funcionalidad de cálculo de resistencia, siguiendo los principios de Arquitectura Limpia (Clean Architecture) y utilizando Dart 3.9+ y Flutter 3.35+.
+ 
+La implementación debe incluir lo siguiente:
+ 
+1. Un widget Scaffold como estructura principal del diseño.
+2. En el cuerpo (body) del Scaffold, un contenedor con elementos de interfaz de usuario para:
+     - Selección de los colores de la Banda 1, Banda 2, Multiplicador y Tolerancia (usando, por ejemplo, DropdownButtons o Contenedores de Color).
+     - Un widget Text principal para mostrar el resultado del cálculo de la resistencia (valor y tolerancia en ohmios).
+3. Un ElevatedButton (o acción implícita) que active el método de cálculo al cambiar una banda.
+4. Una AppBar simple con el título de la aplicación.
+ 
+Por favor, proporciona una breve explicación de la responsabilidad de cada componente e incluye fragmentos de código que ilustren su estructura. Cada componente lógico de la interfaz debe ubicarse en su propio archivo (modularidad) y estar implementado como un StatelessWidget. El archivo de la pantalla principal debe ubicarse en lib/features/resistencia/presentation/pages/resistencia_page.dart.

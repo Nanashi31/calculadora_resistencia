@@ -1,0 +1,14 @@
+Necesito actualizar la clase ResistenciaPage de una aplicación Flutter que utilice Dart 3.9+ y Flutter 3.35+.
+ 
+Por favor, considera los siguientes requisitos:
+ 
+1. Modificación de la ResistenciaPage:
+     - Refactoriza la UI dividiendo la selección de cada banda de color y la visualización del resultado en widgets personalizados más pequeños (StatelessWidget), asegurando que cada uno tenga una única responsabilidad (por ejemplo, un widget BandColorSelector).
+     - Los widgets de selección de banda deben actualizar el estado del Cubit al seleccionar un color.
+     - El widget para la visualización del resultado debe escuchar los cambios en el Cubit para mostrar el valor de la resistencia calculado y actualizado.
+2. Actualización de la gestión de estado:
+     - Confirma que la clase de gestión de estado ya incluye métodos para actualizar las bandas de color y realizar el cálculo.
+3. Explicación detallada:
+     - Para cada paso, proporciona una explicación exhaustiva de cómo estos cambios (uso de BlocBuilder o BlocListener) afectan la modularidad y el rendimiento de la aplicación.
+ 
+Entrega la guía en un formato estructurado, diferenciando claramente cada paso y su respectiva explicación. Asegúrate de que la respuesta respete los principios de Arquitectura Limpia (Clean Architecture) y siga las directrices SOLID.
